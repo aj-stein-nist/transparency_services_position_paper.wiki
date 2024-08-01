@@ -1,2 +1,13 @@
 - Introduction
+  - Thesis
+- Why?
+- What?
+  - Conceptual model of transparency services
+- How?
+  - Transparency services in the wild
+    - Certificate transparency
+    - Software transparency
+    - Binary transparency
+    - Hardware transparency
+- Challenges and gaps
 - Conclusion
