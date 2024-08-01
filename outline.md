@@ -1,6 +1,5 @@
 - Introduction
   - Thesis
-- Why?
 - What?
   - Conceptual model of transparency services
 - How?
@@ -10,4 +9,5 @@
     - Binary transparency
     - Hardware transparency
 - Challenges and gaps
+- Why?
 - Conclusion
