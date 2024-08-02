@@ -7,16 +7,21 @@
 # Other Resources
 
 * Past Work Experiences:
-     * **PACOM/CENTCOM**
-          * Management of shapefiles (vector data) and geospatial data (imagery/LiDAR) for use for humanitarian relief and/or military operations
-              *   where did the data come from
-               *  was the data manipulated
-                     * by who 
-                     * in what way
+     * **PACOM/CENTCOM**  -   Management of shapefiles (vector data) and geospatial data (imagery/LiDAR) for use for humanitarian relief and/or military operations
+          *   where did the data come from
+          *  was the data manipulated
+                * by who 
+                * in what way
+                * why
 
 
      * **DSCA**
+          * SCIP (Security Cooperation Information Portal)/OVERLORD(Operational Verification of Reliable Logistics Oversight Database) Projects   -   Equipment tracking of military equipment
+               * Defense Security Cooperation Agency (DSCA)  officials did not maintain complete  accountability  for  NVDs  and  associated  spare tubes procured for the  ANSF 
+[reference](https://media.defense.gov/2012/Jun/18/2001712501/-1/-1/1/DODIG-2012-103.pdf)  and 
+[reference2](https://www.sigar.mil/pdf/audits/SIGAR-14-84-AR.pdf)
 
+               * How can transparency add value
 
 # Software
 
