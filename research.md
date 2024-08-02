@@ -6,4 +6,17 @@
 
 # Other Resources
 
+* Past Work Experiences:
+     * **PACOM/CENTCOM**
+          * Management of shapefiles (vector data) and geospatial data (imagery/LiDAR) for use for humanitarian relief and/or military operations
+              *   where did the data come from
+               *  was the data manipulated
+                     * by who 
+                     * in what way
+
+
+     * **DSCA**
+
+
 # Software
+
