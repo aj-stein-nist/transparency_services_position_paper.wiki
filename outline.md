@@ -7,6 +7,7 @@
     - Certificate transparency
     - Software transparency
     - Binary transparency
+    - Firmware transparency
     - Hardware transparency
 - Challenges and gaps
 - Why?
